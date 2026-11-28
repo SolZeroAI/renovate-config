@@ -70,6 +70,7 @@ The lockfile command runs with `--ignore-scripts`, so a new dependency version d
 | `postUpgradeTasks` | Runs `nub install --prefer-frozen-lockfile --lockfile-only --ignore-scripts`, which changes only the `nub.lock` entries for the updated packages. |
 | `rebaseWhen: conflicted` | Renovate rebuilds a branch only when it conflicts. The rebuild regenerates `nub.lock`, so no human resolves a lock conflict. |
 | GitHub Actions | Stay on major tags such as `actions/checkout@v7`. Renovate does not pin them to exact versions or SHAs. |
+| Node | `node`, `@types/node`, and the Docker image `mcr.microsoft.com/devcontainers/typescript-node` stay below major version 25. |
 | Labels | `dependencies` on all, `security` on security updates, `release:none` on dev dependencies and GitHub Actions. |
 
 Non-major updates use the schedule `* 12-16 * * 1` (Monday 12:00–16:59 UTC). Callers start Renovate with cron `17 6 * * *` (06:17 UTC). GitHub delivers that schedule event in the early afternoon UTC, and the Monday afternoon window overlaps those runs.
