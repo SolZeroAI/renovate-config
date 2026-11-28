@@ -90,6 +90,15 @@
         "@types/node"
       ],
       "allowedVersions": "<25"
+    },
+    {
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "mcr.microsoft.com/devcontainers/typescript-node"
+      ],
+      "allowedVersions": "<25"
     }
   ]
 }
